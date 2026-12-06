@@ -3,8 +3,8 @@ class Quodeq < Formula
 
   desc "AI-powered source code quality evaluation platform"
   homepage "https://github.com/quodeq/quodeq"
-  url "https://files.pythonhosted.org/packages/1d/dd/9e5dcbed0f6c1cf4886b59bb698e7e380bc5d09a35712a7785933b833541/quodeq-1.17.1.tar.gz"
-  sha256 "685c38c34cbd5e24c66f6d8f927f70de89b8692d50ee49c989df9787d37ffd05"
+  url "https://files.pythonhosted.org/packages/7f/2a/83c377adda4a6fa308a72657d11d667a902ee8f0325e07940400f01d6bdb/quodeq-1.17.2.tar.gz"
+  sha256 "e9698ea218d6132fd87e28a02440b5613503cac4e88d12ca6d8506a43ba37a77"
   license "MIT"
 
   depends_on "python@3.12"
